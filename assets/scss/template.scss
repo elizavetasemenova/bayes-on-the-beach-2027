@@ -1,0 +1,34 @@
+// Footer
+.page-footer {
+  background-color: #0b3954;
+  color: #fff;
+}
+.page-footer a { color: #ffd166; }
+
+// Schedule tables
+#schedule table { width: 100%; margin-bottom: 2rem; }
+#schedule td:first-child { white-space: nowrap; width: 9rem; color: #555; }
+#schedule h3 { margin-top: 2rem; }
+
+// Small "provisional" badge
+.badge-tbc {
+  display: inline-block; padding: .15rem .6rem; border-radius: 1rem;
+  background: #ffd166; color: #0b3954; font-size: .8rem; font-weight: 600;
+}
+
+// Organiser cards: equal-width columns so rows line up
+#organisers .row { justify-content: center; }
+#organisers .people-person {
+  flex: 0 0 220px; max-width: 220px; text-align: center;
+  margin-bottom: 1.5rem; align-self: flex-start;
+}
+@media (max-width: 575px) {
+  #organisers .people-person { flex: 0 0 100%; max-width: 100%; }
+}
+
+.page-footer, .page-footer p, .page-footer .copyright { color: #e6f1f5 !important; }
+
+// Navbar in the same deep blue as the hero
+.navbar-light, .navbar { background-color: #0b3954 !important; }
+.navbar-light .navbar-brand, .navbar-light .navbar-nav .nav-link { color: #fff !important; }
+.navbar-light .navbar-nav .nav-link.active { color: #ffd166 !important; }

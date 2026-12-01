@@ -1,0 +1,14 @@
+# Navigation links: '#<file>' points to a section in content/home/.
+main:
+  - name: About
+    url: '#about'
+    weight: 10
+  - name: Schedule
+    url: '#schedule'
+    weight: 20
+  - name: Apply
+    url: '#apply'
+    weight: 30
+  - name: Organisers
+    url: '#organisers'
+    weight: 40
