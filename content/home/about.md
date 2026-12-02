@@ -8,36 +8,35 @@ design:
   columns: '1'
 ---
 
-AI for science is entering a multimodal, foundation-model era with real promise for climate, health, agriculture and environmental research. But deployment is moving faster than methodological rigour. Many models are poorly calibrated, lack principled uncertainty quantification, and are judged on benchmarks rather than on how reliable they are in high-stakes, changing, data-scarce settings.
+## Why Bayes on the Beach?
 
-African researchers are also too often positioned as downstream users of AI built elsewhere, rather than as co-designers of methods and research agendas. Multilingual data, infrastructure constraints, domain-specific uncertainty and uneven data availability call for probabilistic rigour and methods adapted to local data, not simply pre-trained models applied off the shelf.
+AI is opening new possibilities for scientific discovery, from public health and agriculture to climate and biodiversity. But scientific applications need more than powerful models: they need reliable uncertainty estimates, ways to combine different types of data, and methods that work responsibly in real-world settings.
 
-Communities such as the [Deep Learning Indaba](https://deeplearningindaba.com/) and [Masakhane](https://www.masakhane.io/) have built strong foundations. Bayes on the Beach – Africa 2027 adds a space where **Bayesian and probabilistic AI, multimodal methods, hands-on skills and African-led problem framing** come together.
+These questions are especially pressing where data are fragmented, computational resources are constrained, or scientific priorities are not well represented in mainstream AI development. Progress depends on researchers designing approaches together, grounded in local expertise and shared scientific challenges.
 
-> **Our guiding question:** how can probabilistic, multimodal and responsible AI be co-developed with Global South researchers to address locally grounded scientific and societal challenges, while building lasting communities of shared practice?
+**Bayes on the Beach – Africa 2027** is a small, collaborative retreat in Zanzibar bringing together Schmidt Science Fellows and alumni with researchers from Africa and international scientific communities. Rather than a conventional conference, it prioritises open discussion, practical exchange and partnerships that can continue beyond the event.
 
-### The format
+### Scientific themes
 
-The retreat is inspired by two traditions:
+**Probabilistic AI and uncertainty quantification** — Building models that represent and communicate uncertainty, including with incomplete or heterogeneous scientific data.
 
-* **Bayes on the Beach**: intensive, discussion-driven and focused on probabilistic methods.
-* **The Carpentries and Research Bazaar (ResBaz)**: hands-on, skills-first and community-building.
+**Multimodal AI for discovery** — Combining environmental, spatial, biological and health data to support robust scientific inference.
 
-It is designed for depth rather than scale. About half of the participants will be Schmidt Sciences fellows and alumni. The other half will be researchers, early-career scientists and domain experts from Africa and the wider Global South. Everyone works side by side on real problems.
+**Responsible and equitable AI** — Co-developing research approaches that respect local priorities, data sovereignty, reproducibility, attribution and benefit sharing.
 
-### Learning tracks
+### How we'll work together
 
-* **Multimodal foundation models in science**: architectures and case studies with environmental and biomedical data.
-* **Bayesian inference and uncertainty quantification**: core principles and practical probabilistic programming.
-* **Responsible AI, data sovereignty and evaluation**: ethical frameworks for data use in Global South contexts, reproducibility and open science.
+Across three and a half working days, participants will move between short scientific talks, thematic **Bayes on the Beach Dialogues**, hands-on learning and interdisciplinary research sprints. The format leaves room for informal conversations as well as structured collaboration. An arrival evening and an optional final-afternoon Zanzibar excursion frame the working programme; see the **Draft schedule** for details.
 
-Hackathon teams will work on curated datasets, including public-health data and open climate data (for example ERA5 and TerraClimate).
+To help everyone arrive ready to contribute, accepted participants will receive a **retreat handbook** with the scientific themes, programme and guidance for taking part. A preliminary outline for the community white paper, *Responsible AI for Life Sciences in the Global South: Infrastructure, Methods, and Equity*, will be circulated one week before the retreat. Participants are welcome, but not required, to contribute to the paper.
 
-### What we will build together
+### Beyond the retreat
 
-* **A white paper**, *Responsible AI for Life Sciences in the Global South: Infrastructure, Methods, and Equity*. The outline and writing team will be set at the retreat, with a public preprint planned within about 15 weeks.
-* **A responsible data governance framework** for equitable AI collaboration, covering data sovereignty, attribution and benefit sharing, and explicitly avoiding extractive models of science.
-* **An open GitHub repository** with at least three reproducible multimodal AI tutorial pipelines using synthetic or openly licensed data, launched within four weeks of the event.
-* **3–4 cross-institutional concept notes** for follow-on collaboration, with check-ins at 6 and 12 months.
+The goal is to turn conversations into shared work. During the retreat, participants will identify contributors, responsibilities and next steps for:
 
-The longer-term aim is an ongoing Bayes on the Beach community of practice.
+- A community white paper on responsible AI for life sciences in the Global South.
+- Practical principles for responsible data governance and equitable research partnerships.
+- Open, reproducible tutorials and computational workflows.
+- Cross-institutional research ideas, working groups and potential future proposals.
+
+These outputs will be developed further after Zanzibar, helping build an enduring community of practice across methodological and domain sciences.

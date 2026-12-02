@@ -6,6 +6,7 @@ title: Draft schedule
 subtitle: '<span class="badge-tbc">Provisional – sessions and timings may change</span>'
 design:
   columns: '1'
+  css_class: beach-schedule
 ---
 
 ### Day 0 · Monday 24 May – Arrival
