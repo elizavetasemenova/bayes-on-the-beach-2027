@@ -32,3 +32,105 @@
 .navbar-light, .navbar { background-color: #0b3954 !important; }
 .navbar-light .navbar-brand, .navbar-light .navbar-nav .nav-link { color: #fff !important; }
 .navbar-light .navbar-nav .nav-link.active { color: #ffd166 !important; }
+
+// Beach photograph behind the schedule, with readable foreground panels.
+#schedule.beach-schedule, .beach-schedule {
+  background-image: linear-gradient(rgba(255,255,255,.16), rgba(255,255,255,.24)), url('/img/schedule-beach.webp') !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+.beach-schedule table { background: transparent !important; }
+.beach-schedule th, .beach-schedule td { background: transparent !important; }
+.beach-schedule h2, .beach-schedule h3, .beach-schedule p { color: #14384b; }
+
+// Hero: preserve the actual colours of the sunset photo.
+// The older Wowchemy hero adds a dark overlay; explicitly neutralise it.
+#hero, #hero.wg-hero, .wg-hero {
+  background-image: url('/img/zanzibar-sunset.webp') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+#hero .hero-overlay, .wg-hero .hero-overlay {
+  background: transparent !important;
+  opacity: 0 !important;
+}
+#hero::before, .wg-hero::before {
+  background-color: transparent !important;
+}
+#hero h1, #hero p, .wg-hero h1, .wg-hero p {
+  text-shadow: 0 2px 6px rgba(0,0,0,.6);
+}
+
+// Schedule: two balanced columns, no white table rectangles.
+.beach-schedule .article-style {
+  columns: 2;
+  column-gap: 3rem;
+}
+.beach-schedule .article-style h3 {
+  break-after: avoid;
+  break-inside: avoid;
+  margin-top: 1.25rem;
+}
+.beach-schedule .article-style table {
+  break-inside: avoid;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  width: 100%;
+  margin-bottom: 1.5rem !important;
+}
+.beach-schedule table tr,
+.beach-schedule table th,
+.beach-schedule table td,
+.beach-schedule .table,
+.beach-schedule .table > :not(caption) > * > * {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.beach-schedule table td, .beach-schedule table th {
+  border-color: rgba(13,57,79,.18) !important;
+}
+@media (max-width: 900px) {
+  .beach-schedule .article-style { columns: 1; }
+}
+
+
+// Partner logos: stacked at the right of the homepage, as in the reference screenshot.
+// Uses the supplied transparent Schmidt Sciences logo and existing Oxford SVG.
+#hero .container, .wg-hero .container { position: relative; }
+#hero .container::after, .wg-hero .container::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 1rem;
+  right: 0;
+  width: 330px;
+  height: 330px;
+  background-color: transparent;
+  background-image: url('/img/schmidt-sciences-logo.webp'), url('/img/oxford-logo.svg');
+  background-repeat: no-repeat, no-repeat;
+  background-size: 315px auto, 165px auto;
+  background-position: center top, center bottom;
+  box-shadow: none;
+  border: 0;
+  pointer-events: none;
+}
+@media (max-width: 900px) {
+  #hero .container::after, .wg-hero .container::after {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin: 1.5rem auto 0;
+    width: 100%;
+    max-width: 330px;
+    height: 330px;
+  }
+}
+
+// Special thanks: readable, simple two-column acknowledgement without cards.
+#special-thanks .article-style { max-width: 960px; margin: 0 auto; }
+#special-thanks .article-style h3 { margin-top: 1.6rem; }
+#special-thanks .article-style ul { padding-left: 1.4rem; }

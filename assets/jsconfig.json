@@ -3,7 +3,7 @@
   "baseUrl": ".",
   "paths": {
    "*": [
-    "../../../../../../../../../var/folders/6_/dp12hgzx5yn68lvg2z0rsptr0000gp/T/hugo_cache/modules/filecache/modules/pkg/mod/github.com/wowchemy/wowchemy-hugo-modules/wowchemy/v5@v5.0.0-20220514162808-c83227df436d/assets/*"
+    "../../../../../../var/folders/v0/wml6v2ms4pj8k69cyrw03ds1c542h7/T/hugo_cache/modules/filecache/modules/pkg/mod/github.com/wowchemy/wowchemy-hugo-modules/wowchemy/v5@v5.0.0-20220514162808-c83227df436d/assets/*"
    ]
   }
  }

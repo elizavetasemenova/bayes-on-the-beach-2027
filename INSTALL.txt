@@ -1,0 +1,1 @@
+Copy the assets and static folders into ~/Downloads/BotB-website/bayes-on-the-beach-2027/ and replace matching files. Restart Hugo if needed.
